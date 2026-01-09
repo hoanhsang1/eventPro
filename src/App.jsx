@@ -4,10 +4,8 @@ function App() {
 
   return (
     <>
-      <Write/>
       <Router>
         <Routes>
-          <Route path="/" element = { <Write/> }/>
           <Route path="/write" element = { <Write/> }/>
         </Routes>
       </Router>

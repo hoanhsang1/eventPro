@@ -22,7 +22,7 @@ function Write() {
             <input type="text" value={inputValue}
             onChange={(e) => setInputValues(e.target.value)}
             />
-            <button onClick={saveData}></button>
+            <button onClick={saveData}>Sa</button>
         </div>
     )
 }
